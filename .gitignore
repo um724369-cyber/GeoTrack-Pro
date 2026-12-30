@@ -1,0 +1,16 @@
+@'
+venv/
+.venv/
+__pycache__/
+*.pyc
+backups/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.env
+.env.*
+.streamlit/secrets.toml
+.vscode/
+'@ | Set-Content -Encoding utf8 .gitignore
