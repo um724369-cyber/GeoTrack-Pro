@@ -216,3 +216,70 @@ Python Development Training Project
 ### GeoTrack Pro
 
 *Track. Visualize. Analyze.*
+
+---
+
+## 📸 Application Screenshots
+
+### 1. Dashboard
+System overview, location statistics and interactive map.
+
+![Dashboard](screenshots/dashboard.jpg)
+
+### 2. Location Tracker
+IP-based location detection and manual coordinate entry.
+
+![Location Tracker](screenshots/location-tracker.jpg)
+
+![Location Details](screenshots/location-tracker2.jpg)
+
+### 3. Location History
+Stored location records and CSV export.
+
+![Location History](screenshots/location-history.jpg)
+
+### 4. Route Tracking
+Geographical route visualization between recorded locations.
+
+![Route Tracking](screenshots/route-tracking.jpg)
+
+### 5. Road Route Tracking
+Road-network routing using OSRM and OpenStreetMap.
+
+![Road Routing](screenshots/road-routing.jpg)
+
+### 6. Vehicle Tracking Simulation
+Animated vehicle movement with estimated speed, distance and duration.
+
+![Vehicle Simulation](screenshots/vehicle-simulation.jpg)
+
+![Trip Information](screenshots/vehicle-simulation1.jpg)
+
+### 7. Geofencing
+Virtual geographical boundaries and location status monitoring.
+
+![Geofencing](screenshots/geofencing.jpg)
+
+### 8. Geofence Entry and Exit Events
+Boundary crossing detection, alerts and event history.
+
+![Geofence Events](screenshots/geofence-events.jpg)
+
+### 9. Location Analytics
+Interactive charts, tracking statistics and analytical reports.
+
+![Analytics](screenshots/analytics.jpg)
+
+![Detailed Analytics](screenshots/analytics1.jpg)
+
+### 10. About GeoTrack Pro
+Project information and system overview.
+
+![About](screenshots/about.jpg)
+
+---
+
+<p align="center">
+  <b>🌍 GeoTrack Pro</b><br>
+  Track. Visualize. Analyze.
+</p>
